@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "slug": "unshaped-element-etkilesim-sablon",
+    "rev": 3,
+    "fps": 60,
+    "width": 1080,
+    "height": 1920,
+    "source_doc": "%USERPROFILE%/Documents/Codex/2026-07-09/bu/outputs/unshaped_yetenek_tanitimi_x_element_y_yetenek_sablonu.md",
+    "template": "element-etkilesim",
+    "note": "rev3: S1 sonrasina 2 adet png-frame sablon sahnesi eklendi (S2+S3: ustte BOS resim cercevesi, altta yazi bari, altinda guven) + S4 logo-outro. Cerceveler bos - icerik insan tarafindan eklenir. S1 rev2 ile ayni (element halkasi, ateş glow 2.6s). Metinsiz, sessiz."
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "layout": "element-rods",
+      "duration_s": 5.5,
+      "layoutParams": {
+        "rayColor": "gold",
+        "cx": 540,
+        "cy": 540,
+        "R": 340,
+        "iconSize": 155,
+        "highlight": { "index": 0, "at": 2.6 },
+        "guven": { "src": "guven_pointing.png", "at": 0.5, "w": 440 },
+        "bar": { "at": 1.0, "top": 1010 }
+      }
+    },
+    {
+      "id": 2,
+      "layout": "png-frame",
+      "duration_s": 5,
+      "layoutParams": {
+        "png": { "top": 70, "h": 880, "at": 0.15 },
+        "bar": { "at": 0.4, "top": 1010 },
+        "guven": { "src": "guven_neutral.png", "at": 0.5, "w": 440 }
+      }
+    },
+    {
+      "id": 3,
+      "layout": "png-frame",
+      "duration_s": 5,
+      "layoutParams": {
+        "png": { "top": 70, "h": 880, "at": 0.15 },
+        "bar": { "at": 0.4, "top": 1010 },
+        "guven": { "src": "guven_neutral.png", "at": 0.5, "w": 440 }
+      }
+    },
+    {
+      "id": 4,
+      "layout": "logo-outro",
+      "duration_s": 3
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "slug": "yetenek-kontrol-focus-totem",
+    "rev": 2,
+    "fps": 60,
+    "width": 1080,
+    "height": 1920,
+    "source_doc": "video-kurgu-output/12-Yetenek turleri/ (rev2 sablon: bar-stack + 4x png-frame + outro)"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "layout": "bar-stack",
+      "duration_s": 5,
+      "layoutParams": {
+        "darken": 0.4,
+        "guven": { "src": "guven_neutral.png", "w": 440, "at": 0.5 },
+        "bar": { "top": 1010, "at": 0.4 },
+        "small": { "count": 4, "h": 150, "gap": 26, "at": 0.7, "step": 0.15 }
+      }
+    },
+    {
+      "id": 2,
+      "layout": "png-frame",
+      "duration_s": 6,
+      "layoutParams": {
+        "darken": 0.4,
+        "png": { "src": "ingame1.png", "at": 0.1 },
+        "bar": { "top": 1010, "at": 0.4 },
+        "guven": { "src": "guven_neutral.png", "w": 440, "at": 0.5 }
+      }
+    },
+    {
+      "id": 3,
+      "layout": "png-frame",
+      "duration_s": 6,
+      "layoutParams": {
+        "darken": 0.4,
+        "png": { "src": "screenshot.png", "at": 0.1 },
+        "bar": { "top": 1010, "at": 0.4 },
+        "guven": { "src": "guven_neutral.png", "w": 440, "at": 0.5 }
+      }
+    },
+    {
+      "id": 4,
+      "layout": "png-frame",
+      "duration_s": 6,
+      "layoutParams": {
+        "darken": 0.4,
+        "png": { "src": "ingame1.png", "at": 0.1 },
+        "bar": { "top": 1010, "at": 0.4 },
+        "guven": { "src": "guven_neutral.png", "w": 440, "at": 0.5 }
+      }
+    },
+    {
+      "id": 5,
+      "layout": "png-frame",
+      "duration_s": 6,
+      "layoutParams": {
+        "darken": 0.4,
+        "png": { "src": "screenshot.png", "at": 0.1 },
+        "bar": { "top": 1010, "at": 0.4 },
+        "guven": { "src": "guven_neutral.png", "w": 440, "at": 0.5 }
+      }
+    },
+    {
+      "id": 6,
+      "layout": "logo-outro",
+      "duration_s": 3,
+      "layoutParams": { "src": "logo_anim.mp4" }
+    }
+  ]
+}

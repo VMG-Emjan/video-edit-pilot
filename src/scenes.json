@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "slug": "unshaped-senaryo4-dash-sistemi",
+    "rev": 8,
+    "fps": 60,
+    "width": 1080,
+    "height": 1920,
+    "source_doc": "%USERPROFILE%/Documents/Codex/2026-07-09/bu/outputs/unshaped_senaryo_4_dash_sistemi.md",
+    "note": "rev8: KURAL DEGISTI (insan 2026-08-01) - guvenin ustune yazi bari KOYULMAZ. Tum sahnelerden bar kaldirildi (kod tarafinda core.tsx BottomBar kaynakta kapatildi). Pencere konumu rev7 ile ayni (stage.top=185). Digerleri rev7 ile ayni."
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "layout": "dash-scene",
+      "duration_s": 4.5,
+      "assets": [
+        "w_idle_6",
+        "fireball_rain_14",
+        "sand_bg"
+      ],
+      "layoutParams": {
+        "mode": "setup",
+        "active": null,
+        "guven": {
+          "src": "guven_staring.png",
+          "at": 0.4
+        },
+        "fireballConverge": {
+          "scale": 2.4,
+          "timeScale": 0.5,
+          "startAt": 0.2,
+          "holdR": 250,
+          "startR": 950,
+          "approach": 1.7,
+          "dirs": [
+            {
+              "x": -0.75,
+              "y": -0.66
+            },
+            {
+              "x": 0.08,
+              "y": -1
+            },
+            {
+              "x": 0.75,
+              "y": -0.66
+            }
+          ]
+        },
+        "sceneBg": "sand_bg.png",
+        "hideRing": true,
+        "hideDashBar": true,
+        "stage": {
+          "top": 185,
+          "h": 640
+        },
+        "charScale": 3.2
+      }
+    },
+    {
+      "id": 2,
+      "layout": "dash-scene",
+      "duration_s": 5,
+      "assets": [
+        "warrior_dash_9",
+        "sand_bg"
+      ],
+      "layoutParams": {
+        "mode": "eyeframe",
+        "active": 1,
+        "sceneBg": "sand_bg.png",
+        "hideRing": true,
+        "showcaseGif": {
+          "sheet": "warrior_dash_9.png",
+          "frames": 9,
+          "frameW": 240,
+          "frameH": 192,
+          "animFps": 10,
+          "motion": "none"
+        },
+        "guven": {
+          "src": "guven_satisfied_01.png",
+          "at": 0.4
+        },
+        "hideDashBar": true,
+        "stage": {
+          "top": 185,
+          "h": 640
+        }
+      }
+    },
+    {
+      "id": 3,
+      "layout": "dash-scene",
+      "duration_s": 5,
+      "assets": [
+        "warrior_roll_7",
+        "sand_bg"
+      ],
+      "layoutParams": {
+        "mode": "longdash",
+        "active": 0,
+        "sceneBg": "sand_bg.png",
+        "hideRing": true,
+        "showcaseGif": {
+          "sheet": "warrior_roll_7.png",
+          "frames": 7,
+          "frameW": 192,
+          "frameH": 192,
+          "animFps": 6,
+          "motion": "roll",
+          "cycleGap": 0.8,
+          "travel": 0.5
+        },
+        "guven": {
+          "src": "guven_important.png",
+          "at": 0.4
+        },
+        "hideDashBar": true,
+        "stage": {
+          "top": 185,
+          "h": 640
+        }
+      }
+    },
+    {
+      "id": 4,
+      "layout": "dash-scene",
+      "duration_s": 5,
+      "assets": [
+        "warrior_blink_18",
+        "sand_bg"
+      ],
+      "layoutParams": {
+        "mode": "blink",
+        "active": 2,
+        "sceneBg": "sand_bg.png",
+        "hideRing": true,
+        "showcaseGif": {
+          "sheet": "warrior_blink_18.png",
+          "frames": 18,
+          "frameW": 192,
+          "frameH": 224,
+          "animFps": 7,
+          "motion": "blink",
+          "cycleGap": 0.8,
+          "vanishMid": 10
+        },
+        "guven": {
+          "src": "guven_amazed.png",
+          "at": 0.4
+        },
+        "hideDashBar": true,
+        "stage": {
+          "top": 185,
+          "h": 640
+        }
+      }
+    },
+    {
+      "id": 6,
+      "layout": "logo-outro",
+      "duration_s": 3
+    }
+  ]
+}

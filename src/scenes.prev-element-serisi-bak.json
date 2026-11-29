@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "slug": "unshaped-yetenek-duvar-alan",
+    "rev": 1,
+    "fps": 60,
+    "width": 1080,
+    "height": 1920,
+    "source_doc": "Documents/Codex/2026-07-09/bu/outputs/unshaped_yetenek_turleri_video_2_duvar_alan_kontrolu.md"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "layout": "ability-stage",
+      "duration_s": 7,
+      "layoutParams": {
+        "darken": 0.42,
+        "hero": { "sheet": "w_idle_6.png", "frames": 6, "frameW": 96, "x": 90, "y": 1120, "scale": 5 },
+        "enemies": [
+          { "id": "e1", "sheet": "dummy_idle_5.png", "frames": 5, "frameW": 64, "x": 860, "y": 1230, "scale": 4, "flip": true, "at": 0.2, "moveTo": { "x": 660, "y": 1230, "at": 0.3, "dur": 1.6 } },
+          { "id": "e2", "sheet": "dummy_idle_5.png", "frames": 5, "frameW": 64, "x": 950, "y": 1380, "scale": 4, "flip": true, "at": 0.2, "moveTo": { "x": 720, "y": 1380, "at": 0.3, "dur": 1.6 } },
+          { "id": "e3", "sheet": "dummy_idle_5.png", "frames": 5, "frameW": 64, "x": 990, "y": 1120, "scale": 4, "flip": true, "at": 0.2, "moveTo": { "x": 880, "y": 900, "at": 2.8, "dur": 2.2 } },
+          { "id": "e4", "sheet": "dummy_idle_5.png", "frames": 5, "frameW": 64, "x": 1000, "y": 1470, "scale": 4, "flip": true, "at": 0.2, "moveTo": { "x": 900, "y": 1600, "at": 2.8, "dur": 2.2 } }
+        ],
+        "cursor": [
+          { "x": 600, "y": 1500, "at": 0.8 }
+        ],
+        "walls": [
+          { "x": 560, "y": 1630, "cols": 4, "at": 1.5, "scale": 7, "spawn": { "sheet": "wall_spawn_5.png", "frames": 5, "frameW": 32, "frameH": 32, "animFps": 14 }, "staticSheet": "wall_col_00.png" }
+        ],
+        "targetLines": [
+          { "x1": 380, "y1": 1500, "x2": 740, "y2": 1500, "at": 1.0 }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "layout": "ability-stage",
+      "duration_s": 7,
+      "layoutParams": {
+        "darken": 0.45,
+        "hero": { "sheet": "w_def_6.png", "frames": 6, "frameW": 96, "x": 300, "y": 1120, "scale": 5, "switchTo": { "sheet": "w_off_6.png", "frames": 6, "frameW": 96, "at": 3.0, "animFps": 14 } },
+        "placed": [
+          { "id": "mwall", "sheet": "metal_wall_17.png", "frames": 17, "frameW": 192, "frameH": 128, "x": 600, "y": 1630, "scale": 3, "at": 0.4, "animFps": 14, "loop": false, "glow": "#9fb4c8", "pushTo": { "x": 880, "at": 3.2, "dur": 0.55 } }
+        ],
+        "enemies": [
+          { "id": "e1", "sheet": "dummy_idle_5.png", "frames": 5, "frameW": 64, "x": 840, "y": 1250, "scale": 4, "flip": true, "at": 0.2, "moveTo": { "x": 1010, "y": 1250, "at": 3.35, "dur": 0.6 } },
+          { "id": "e2", "sheet": "dummy_idle_5.png", "frames": 5, "frameW": 64, "x": 900, "y": 1410, "scale": 4, "flip": true, "at": 0.2, "moveTo": { "x": 1050, "y": 1410, "at": 3.35, "dur": 0.6 } }
+        ],
+        "shake": { "amp": 11, "from": 3.2, "until": 3.7 },
+        "flashAt": 3.35
+      }
+    },
+    {
+      "id": 3,
+      "layout": "ability-stage",
+      "duration_s": 8,
+      "layoutParams": {
+        "darken": 0.45,
+        "hero": { "sheet": "w_idle_6.png", "frames": 6, "frameW": 96, "x": 110, "y": 1120, "scale": 5 },
+        "zones": [
+          { "x": 400, "y": 1570, "rx": 235, "ry": 82, "at": 0.8, "color": "#ff5a3a", "ring": true },
+          { "x": 780, "y": 1570, "rx": 205, "ry": 76, "at": 1.6, "color": "#4bd66b", "ring": true }
+        ],
+        "placed": [
+          { "id": "burn", "sheet": "burn_loop_19.png", "frames": 19, "frameW": 160, "frameH": 160, "x": 400, "y": 1660, "scale": 3, "at": 0.8, "start": { "sheet": "burn_start_6.png", "frames": 6, "frameW": 160, "frameH": 160, "animFps": 14 }, "startDur": 0.4, "glow": "#ff7a3a", "animFps": 16 },
+          { "id": "quag", "sheet": "quagmire_16.png", "frames": 16, "frameW": 64, "frameH": 64, "x": 780, "y": 1650, "scale": 6, "at": 1.6, "glow": "#4bd66b", "animFps": 12 }
+        ],
+        "enemies": [
+          { "id": "e1", "sheet": "dummy_idle_5.png", "frames": 5, "frameW": 64, "x": 400, "y": 1340, "scale": 4, "at": 0.2, "moveTo": { "x": 250, "y": 1330, "at": 2.2, "dur": 2.4 } },
+          { "id": "e2", "sheet": "dummy_idle_5.png", "frames": 5, "frameW": 64, "x": 780, "y": 1360, "scale": 4, "at": 0.2, "moveTo": { "x": 815, "y": 1360, "at": 2.0, "dur": 5.5 } }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "layout": "ability-stage",
+      "duration_s": 8,
+      "layoutParams": {
+        "darken": 0.48,
+        "hero": { "sheet": "w_idle_6.png", "frames": 6, "frameW": 96, "x": 110, "y": 1120, "scale": 5, "switchTo": { "sheet": "w_off_6.png", "frames": 6, "frameW": 96, "at": 6.0, "animFps": 14 } },
+        "walls": [
+          { "x": 540, "y": 1630, "cols": 3, "at": 0.4, "scale": 7, "spawn": { "sheet": "wall_spawn_5.png", "frames": 5, "frameW": 32, "frameH": 32, "animFps": 14 }, "staticSheet": "wall_col_00.png" }
+        ],
+        "zones": [
+          { "x": 330, "y": 1580, "rx": 175, "ry": 66, "at": 1.0, "color": "#ff5a3a", "ring": true },
+          { "x": 820, "y": 1580, "rx": 170, "ry": 66, "at": 1.0, "color": "#4bd66b", "ring": true }
+        ],
+        "placed": [
+          { "id": "burn", "sheet": "burn_loop_19.png", "frames": 19, "frameW": 160, "frameH": 160, "x": 330, "y": 1660, "scale": 2.6, "at": 1.0, "start": { "sheet": "burn_start_6.png", "frames": 6, "frameW": 160, "frameH": 160, "animFps": 14 }, "startDur": 0.4, "glow": "#ff7a3a", "animFps": 16 },
+          { "id": "quag", "sheet": "quagmire_16.png", "frames": 16, "frameW": 64, "frameH": 64, "x": 820, "y": 1650, "scale": 5, "at": 1.0, "glow": "#4bd66b", "animFps": 12 }
+        ],
+        "enemies": [
+          { "id": "e1", "sheet": "dummy_idle_5.png", "frames": 5, "frameW": 64, "x": 560, "y": 980, "scale": 4, "at": 0.2, "moveTo": { "x": 560, "y": 1360, "at": 1.0, "dur": 2.0 } },
+          { "id": "e2", "sheet": "dummy_idle_5.png", "frames": 5, "frameW": 64, "x": 700, "y": 1420, "scale": 4, "at": 0.2, "blinkTo": { "x": 240, "y": 1430, "at": 4.2 } }
+        ],
+        "rings": [
+          { "x": 560, "y": 1560, "rx": 120, "color": "#5ad0ff", "at": 3.2, "flashAt": 3.5 }
+        ],
+        "flashAt": 3.5
+      }
+    }
+  ]
+}
